@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KEA College Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>KEA College Predictor</h1>
+
+<form action="result.php" method="POST">
+
+    <label>Enter KEA Rank:</label>
+    <input type="number" name="rank" required>
+
+    <label>Category:</label>
+    <select name="category">
+        <option value="GM">GM</option>
+        <option value="OBC">OBC</option>
+    </select>
+
+    <label>Branch:</label>
+    <select name="branch">
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+    </select>
+
+    <button type="submit">Predict Colleges</button>
+
+</form>
+
+</body>
+</html>

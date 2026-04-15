@@ -1,0 +1,21 @@
+<colleges>
+
+    <college>
+        <name>UVCE</name>
+        <branch>CSE</branch>
+        <cutoff>1500</cutoff>
+    </college>
+
+    <college>
+        <name>RVCE</name>
+        <branch>CSE</branch>
+        <cutoff>1000</cutoff>
+    </college>
+
+    <college>
+        <name>BMSCE</name>
+        <branch>ECE</branch>
+        <cutoff>3000</cutoff>
+    </college>
+
+</colleges>
